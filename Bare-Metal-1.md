@@ -8,4 +8,7 @@ Steps:
 - Go to datastores, upload ISOs to the datastore (super easy, use the upload gui).
 ![image](https://user-images.githubusercontent.com/65420134/214611565-263f2b83-07bc-46c0-8d27-e501d7a2febb.png)
 - From here you need to then configure a virtual switch and portgroup in order to begin network customization. Create a new vswitch and name it 480-wan. Then create a 480-wan portgroup
-![image](https://user-images.githubusercontent.com/65420134/214611565-263f2b83-07bc-46c0-8d27-e501d7a2febb.png)
+![image](https://user-images.githubusercontent.com/65420134/214611855-b5e98c39-6b32-4574-94fb-e99f3b8dedf3.png)
+![image](https://user-images.githubusercontent.com/65420134/214612096-700e9b56-74d7-40d1-847b-4f1dcc896e3e.png)
+
+
