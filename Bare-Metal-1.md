@@ -10,5 +10,8 @@ Steps:
 - From here you need to then configure a virtual switch and portgroup in order to begin network customization. Create a new vswitch and name it 480-wan. Then create a 480-wan portgroup
 ![image](https://user-images.githubusercontent.com/65420134/214611855-b5e98c39-6b32-4574-94fb-e99f3b8dedf3.png)
 ![image](https://user-images.githubusercontent.com/65420134/214612096-700e9b56-74d7-40d1-847b-4f1dcc896e3e.png)
+- Next we need a vm to put on the network. Create a VYOS firewall machine with the following specs:
+![image](https://user-images.githubusercontent.com/65420134/214614152-d4cc5982-362d-4082-b5a5-632d2f60b7cd.png)
+
 
 
