@@ -13,5 +13,23 @@ Steps:
 - Next we need a vm to put on the network. Create a VYOS firewall machine with the following specs:
 ![image](https://user-images.githubusercontent.com/65420134/214614152-d4cc5982-362d-4082-b5a5-632d2f60b7cd.png)
 
+- Boot firewall and run install image. From here prep for snapshot
+- delete interfaces ethernet eth0 hw-id
+- delete interfaces ethernet eth1 hw-id
+- set interfaces ethernet eth0 address dhcp
+- set service ssh listen-address 0.0.0.0
+- commit
+- save
+
+All the usuals:
+- nat forwarding ( set nat source rule 10 source address 10.0.17.0/24, outbound-interface eth0, translation address masquerade )
+- dns forwarding ( set service dns forwarding listen-address 10.0.17.2, allow-from 10.0.17.0/24, system )
+- name-server ( set system name-server 192.168.4.4, 4.5 )
+- static route to gateway ( set protocols static route 0.0.0.0/0 next-hop 192.168.7.250 )
+- interfaces ( set interfaces ethernet eth0 description "vmnet", address 10.0.17.2 )
+
+
+![image](https://user-images.githubusercontent.com/65420134/216087443-bf21a8cd-88f7-4633-a394-a7098fa118c4.png)
+
 
 
