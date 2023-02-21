@@ -61,7 +61,6 @@ Commands:
 
 - `Install-WindowsFeature -Name dhcp -IncludeManagementTools`
 
-Check:
 - `Get-Windowseature -Name *dhcp*`
 
 - `Add-DhcpServerInDC -DnsName guinther.local -IPAddress 10.0.17.4`
