@@ -31,4 +31,12 @@ New ad user: https://learn.microsoft.com/en-us/powershell/module/activedirectory
 
 
 DNS NEED TO KNOW: https://www.cbtnuggets.com/blog/technology/networking/forward-vs-reverse-dns-lookup-zones-do-you-need-both 
+
 Next I used these articles to create reverse lookup zone: https://learn.microsoft.com/en-us/powershell/module/dnsserver/set-dnsserverprimaryzone?view=windowsserver2022-ps , https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecordptr?view=windowsserver2022-ps
+
+Commands:
+- `Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “10.0.17.4.in-addr.arpa.dns”`
+
+Then for each machine:
+- `Add-DnsServerResourceRecordA -Name "name" -ZoneName "guinther.local" -AllowUpdateAny -IPv4Address "x.x.x.x"`
+- `Add-DnsServerResourceRecordPtr -Name "Name" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -PtrDomainName "guinther.local"`
