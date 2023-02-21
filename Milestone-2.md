@@ -35,7 +35,9 @@ DNS NEED TO KNOW: https://www.cbtnuggets.com/blog/technology/networking/forward-
 Next I used these articles to create reverse lookup zone: https://learn.microsoft.com/en-us/powershell/module/dnsserver/set-dnsserverprimaryzone?view=windowsserver2022-ps , https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecordptr?view=windowsserver2022-ps
 
 Commands:
-- `Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “10.0.17.4.in-addr.arpa.dns”`
+
+This first one creates the primary zone, used as a library of devices in the main specified Domain:
+- `Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “17.0.10.in-addr.arpa.dns”`
 
 Then for each machine:
 - `Add-DnsServerResourceRecordA -Name "name" -ZoneName "guinther.local" -AllowUpdateAny -IPv4Address "x.x.x.x"`
@@ -43,3 +45,6 @@ Then for each machine:
 
 Then set DNS forwarding: 
 - `Add-DnsServerForwarder -IPAddress 8.8.8.8 -PassThru`
+
+Test Server:
+- `Test-DnsServer -IPAddress 10.0.17.4 -ZoneName "guinther.local"`
