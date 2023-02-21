@@ -9,9 +9,9 @@ Sconfig:
 - Updates: manual
 - Timezone: UTC-5
 - Hostname: DC1-sam
-
-use sysprep script https://tinyurl.com/480sysprep
-Ip: 10.0.17.4, gw 10.0.17.2 dns 10.0.17.2
+Machine:
+- use sysprep script https://tinyurl.com/480sysprep
+- Ip: 10.0.17.4, gw 10.0.17.2 dns 10.0.17.2
 
 Powershell:
 Used this article for these first two commands to install adds and forest: https://www.dell.com/support/kbdoc/en-us/000121955/installing-active-directory-domain-services-and-promoting-the-server-to-a-domain-controller 
