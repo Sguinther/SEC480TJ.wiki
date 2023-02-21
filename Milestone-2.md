@@ -9,6 +9,7 @@ Sconfig:
 - Updates: manual
 - Timezone: UTC-5
 - Hostname: DC1-sam
+
 Machine:
 - use sysprep script https://tinyurl.com/480sysprep
 - Ip: 10.0.17.4, gw 10.0.17.2 dns 10.0.17.2
