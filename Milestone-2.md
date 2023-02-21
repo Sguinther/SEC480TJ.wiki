@@ -40,3 +40,6 @@ Commands:
 Then for each machine:
 - `Add-DnsServerResourceRecordA -Name "name" -ZoneName "guinther.local" -AllowUpdateAny -IPv4Address "x.x.x.x"`
 - `Add-DnsServerResourceRecordPtr -Name "Name" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -PtrDomainName "guinther.local"`
+
+Then set DNS forwarding: 
+- `Add-DnsServerForwarder -IPAddress 8.8.8.8 -PassThru`
