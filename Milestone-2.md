@@ -31,4 +31,4 @@ New ad user: https://learn.microsoft.com/en-us/powershell/module/activedirectory
 
 
 DNS NEED TO KNOW: https://www.cbtnuggets.com/blog/technology/networking/forward-vs-reverse-dns-lookup-zones-do-you-need-both 
-Next I used these articles to create reverse lookup zone 
+Next I used these articles to create reverse lookup zone: https://learn.microsoft.com/en-us/powershell/module/dnsserver/set-dnsserverprimaryzone?view=windowsserver2022-ps , https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecordptr?view=windowsserver2022-ps
