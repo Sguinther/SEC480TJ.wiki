@@ -48,3 +48,8 @@ Then set DNS forwarding:
 
 Test Server:
 - `Test-DnsServer -IPAddress 10.0.17.4 -ZoneName "guinther.local"`
+
+Result:
+
+![image](https://user-images.githubusercontent.com/65420134/220245675-98952a3a-f024-44fc-b01e-c1ae8e69afc9.png)
+
