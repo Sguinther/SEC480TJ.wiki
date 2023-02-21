@@ -27,7 +27,7 @@ Once logged in to your existing account, open powershell and make a new account:
 New ad user: https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps , https://adamtheautomator.com/new-aduser/ , https://techexpert.tips/powershell/powershell-create-domain-user-account/ 
 
 - New-ADUser -Name sam-adm -AccountPassword(Read-Host -AsSecureString "Password") | Enable-ADAccount
-Add-ADGroupMember -Identity "Domain Admins" -Members sam-adm
+- Add-ADGroupMember -Identity "Domain Admins" -Members sam-adm
 
 
 DNS NEED TO KNOW: https://www.cbtnuggets.com/blog/technology/networking/forward-vs-reverse-dns-lookup-zones-do-you-need-both 
