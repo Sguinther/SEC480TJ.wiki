@@ -32,6 +32,8 @@ New ad user: https://learn.microsoft.com/en-us/powershell/module/activedirectory
 
 DNS NEED TO KNOW: https://www.cbtnuggets.com/blog/technology/networking/forward-vs-reverse-dns-lookup-zones-do-you-need-both 
 
+Also just watch this: https://www.youtube.com/watch?v=chtrmB1CpOU 
+
 Next I used these articles to create reverse lookup zone: https://learn.microsoft.com/en-us/powershell/module/dnsserver/set-dnsserverprimaryzone?view=windowsserver2022-ps , https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecordptr?view=windowsserver2022-ps
 
 Commands:
@@ -52,4 +54,34 @@ Test Server:
 Result:
 
 ![image](https://user-images.githubusercontent.com/65420134/220245675-98952a3a-f024-44fc-b01e-c1ae8e69afc9.png)
+
+DHCP:
+
+Commands:
+
+- `Install-WindowsFeature -Name dhcp -IncludeManagementTools`
+
+Check:
+- `Get-Windowseature -Name *dhcp*`
+
+- `Add-DhcpServerInDC -DnsName guinther.local -IPAddress 10.0.17.4`
+
+- `Add-DhcpServerSecurityGroup`
+
+- `Restart-Service dhcpserver`
+
+- `Add-DhcpServerv4Scope -Name Scope1 -StartRange  10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active`
+
+- `Set-DhcpServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain guinther.local -DnsServer 10.0.17.4 -Router 10.0.17.2`
+
+- `Add-DhcpServerInDC -DnsName guinther.local -IPAddress 10.0.17.4`
+
+Check:
+
+- `Get-DhcpServerv4Scope`
+- `Get-DhcpServerInDC`
+
+- `Restart-Service dhcpserver`
+
+
 
