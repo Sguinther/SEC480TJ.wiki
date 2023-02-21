@@ -20,5 +20,15 @@ Used this article for these first two commands to install adds and forest: https
 - Add-WindowsFeature AD-Domain-Services
 - Install-ADDSForest -DomainName guinther.local -Install-DNS
 
+After this, your machine will restart and you will see domian name before your username.
+
+Once logged in to your existing account, open powershell and make a new account:
+
+New ad user: https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps , https://adamtheautomator.com/new-aduser/ , https://techexpert.tips/powershell/powershell-create-domain-user-account/ 
+
+- New-ADUser -Name sam-adm -AccountPassword(Read-Host -AsSecureString "Password") | Enable-ADAccount
+Add-ADGroupMember -Identity "Domain Admins" -Members sam-adm
+
+
 DNS NEED TO KNOW: https://www.cbtnuggets.com/blog/technology/networking/forward-vs-reverse-dns-lookup-zones-do-you-need-both 
-Next I used this article to create reverse lookup zone 
+Next I used these articles to create reverse lookup zone 
