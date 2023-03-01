@@ -12,7 +12,7 @@ To create a self signed cert for our environment, we can run:
 
 To better view the info:
 
-- `$cert | Format-List -Property *
+- `$cert | Format-List -Property *`
 
 Should look like this:
 
@@ -21,4 +21,4 @@ Should look like this:
 
 After this, lets get things organized so we can effectively and accurately delegate control:
 
-- New-ADOrganizationalUnit -Name "accounts" -Path "DC=guinther,DC=local" -ProtectionFromAcidentalDeletion $False
+- `New-ADOrganizationalUnit -Name "accounts" -Path "DC=guinther,DC=local" -ProtectionFromAcidentalDeletion $False`
