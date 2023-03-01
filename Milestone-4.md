@@ -1,0 +1,18 @@
+VCenter AD Integration, PowerCLI and Linked Clones:
+
+Vcenter SSO:
+
+So we are going to need some PKI established here to ensure trust, lets get server manager ADCS (active directory cert authority) downloaded:
+
+- `Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools`
+
+To create a self signed cert for our environment, we can run:
+
+- `$cert = New-SelfSignedCertificate -Subject guinther.local`
+
+To better view the info:
+
+- `$cert | Format-List -Property *
+
+
+![image](https://user-images.githubusercontent.com/65420134/222194305-219abc50-a113-45dd-a56a-4869221ebe19.png)
