@@ -14,5 +14,11 @@ To better view the info:
 
 - `$cert | Format-List -Property *
 
+Should look like this:
 
 ![image](https://user-images.githubusercontent.com/65420134/222194305-219abc50-a113-45dd-a56a-4869221ebe19.png)
+
+
+After this, lets get things organized so we can effectively and accurately delegate control:
+
+- New-ADOrganizationalUnit -Name "accounts" -Path "DC=guinther,DC=local" -ProtectionFromAcidentalDeletion $False
