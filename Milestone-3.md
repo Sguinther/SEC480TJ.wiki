@@ -1,0 +1,27 @@
+Vcenter:
+
+Start by mounting Xubuntu-wan1 with the vcenter iso in order to deploy it on the device:
+
+![image](https://user-images.githubusercontent.com/65420134/222604719-86dd72f9-3bc1-427a-8843-cdd260e7a422.png)
+
+From here, you will now have a media directory on your machine: 
+
+![image](https://user-images.githubusercontent.com/65420134/222604835-57c8075c-e965-4ad8-ba7d-e713382de43a.png)
+
+This is where we will use the command:
+
+- `./installer`
+
+This will run the installation GUI.
+
+From here just input info containing your infrastructure specific IPs and such:
+
+DNS:
+- 10.0.17.4 (your AD server)
+
+Gateway:
+- 10.0.17.2 (your firewall)
+
+Vcenter IP:
+- 192.168.7.34 (my esxi server)
+- 10.0.17.3 (the to be deployed v center server)
