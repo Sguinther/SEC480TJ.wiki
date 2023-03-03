@@ -25,3 +25,8 @@ Gateway:
 Vcenter IP:
 - 192.168.7.34 (my esxi server)
 - 10.0.17.3 (the to be deployed v center server)
+
+
+Once signed in, just add a new datacenter and host to that data center. When you enter your esxi server ip (mine is 192.168.7.34), it will populate the gui with your vms:
+
+![image](https://user-images.githubusercontent.com/65420134/222605265-bb7d69c9-9fab-4728-9f18-d0fd312d4d37.png)
