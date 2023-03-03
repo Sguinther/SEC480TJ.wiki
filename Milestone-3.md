@@ -1,5 +1,7 @@
 Vcenter:
 
+Video: https://drive.google.com/file/d/1Al9X9vpZlLDbyLN9C78bhBqxcTnPhyCk/view?usp=sharing 
+
 Start by mounting Xubuntu-wan1 with the vcenter iso in order to deploy it on the device:
 
 ![image](https://user-images.githubusercontent.com/65420134/222604719-86dd72f9-3bc1-427a-8843-cdd260e7a422.png)
