@@ -5,6 +5,10 @@ Vcenter SSO:
 So we are going to need some PKI established here to ensure trust, lets get server manager ADCS (active directory cert authority) downloaded:
 
 - `Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools`
+- $c = Get-Credential
+- Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -CACommonName DC1Cert -Credential $c -CryptoProviderName "ECDSA_P256#Microsoft Software Key Storage Provider" -KeyLength 256 -HashAlgorithmName SHA256 -ValidityPeriod Years -ValidityPeriodUnits 3
+
+RESTART HERE
 
 To create a self signed cert for our environment, we can run:
 
