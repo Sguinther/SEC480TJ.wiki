@@ -10,6 +10,15 @@ So we are going to need some PKI established here to ensure trust, lets get serv
 
 RESTART HERE
 
+Next, go to the web interface for your vcenter on XUBUNTUWAN and fidn the AD controls under administration -> configuration and press join ad:
+
+![image](https://user-images.githubusercontent.com/65420134/222995458-02a0234c-8b3e-4f5a-a4d1-6327f465c202.png)
+
+If this part doesn't work due to a hostname issue, change the hostname by going to 10.0.17.x:5480 and under network, you can change the hostname to name@yourdomain.local (only works if your DNS records reflect it)
+
+![image](https://user-images.githubusercontent.com/65420134/222996390-18288ec2-2f78-458c-96cb-0f368fdb8b22.png)
+
+
 To create a self signed cert for our environment, we can run:
 
 - `$cert = New-SelfSignedCertificate -Subject guinther.local`
