@@ -19,6 +19,11 @@ If this part doesn't work due to a hostname issue, change the hostname by going 
 ![image](https://user-images.githubusercontent.com/65420134/222996390-18288ec2-2f78-458c-96cb-0f368fdb8b22.png)
 
 
+After rebooting, your AD page should look like this:
+
+![image](https://user-images.githubusercontent.com/65420134/225379314-da0ada98-dca6-4e20-a7b0-6e5ddeb6426c.png)
+
+
 To create a self signed cert for our environment, we can run:
 
 - `$cert = New-SelfSignedCertificate -Subject guinther.local`
