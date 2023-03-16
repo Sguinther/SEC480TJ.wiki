@@ -50,3 +50,7 @@ The identity source allows for single sign on over ldap. Fill out this page to d
 
 ![image](https://user-images.githubusercontent.com/65420134/225721981-be358a0a-760a-4dfc-bc04-9207eb008136.png)
  
+Here you should add your name-adm account to administrators for the vsphere domain in users and groups. This will allow you to sign in to your adm account on the hypervior like so:
+
+![image](https://user-images.githubusercontent.com/65420134/225770197-47bc00c7-ddb8-4d6b-9b1d-f25e5847ff9a.png)
+ 
