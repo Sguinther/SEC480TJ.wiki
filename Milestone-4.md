@@ -39,4 +39,14 @@ Should look like this:
 
 After this, lets get things organized so we can effectively and accurately delegate control:
 
-- `New-ADOrganizationalUnit -Name "accounts" -Path "DC=guinther,DC=local" -ProtectionFromAcidentalDeletion $False`
+- `New-ADOrganizationalUnit -Name "480" -Path "DC=guinther,DC=local" -ProtectionFromAcidentalDeletion $False`
+
+Do this twice more for accounts and then serviceacounts therein:
+- -Path "OU=serviceaccounts,OU=accounts,OU=480,DC=guinther,DC=local"
+
+IDENTITY SOURCE:
+
+The identity source allows for single sign on over ldap. Fill out this page to do so:
+
+![image](https://user-images.githubusercontent.com/65420134/225721981-be358a0a-760a-4dfc-bc04-9207eb008136.png)
+ 
