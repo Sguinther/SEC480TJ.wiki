@@ -13,3 +13,6 @@ In this milestone we expanded upon our 480 utils psm1 script:
 ``
 
 - added Set-Network, which sets networks on VMs based on a name input parameter
+
+
+$global:new_vm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName $dest_network -Confirm:$false
