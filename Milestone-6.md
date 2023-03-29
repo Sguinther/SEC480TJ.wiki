@@ -16,3 +16,8 @@ In this milestone we expanded upon our 480 utils psm1 script:
 
 
 $global:new_vm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName $dest_network -Confirm:$false
+
+
+Successful ansible:
+
+![image](https://user-images.githubusercontent.com/65420134/228687388-382b8f05-c14d-4a4f-954a-20e393613e31.png)
