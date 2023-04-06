@@ -30,5 +30,11 @@ Here we need to clone 3 rocky boxes from the rockee base snapshot, heres what on
 
 ![image](https://user-images.githubusercontent.com/65420134/230255698-32ef1a26-2589-4ab5-af6c-672258a9c1a4.png)
 
+If all went well with your dhcp set up using ansible, the first pass of this should reflect your dhcp pool's first address, which for me was .150:
+
+![image](https://user-images.githubusercontent.com/65420134/230255939-cd278b96-fa2e-4a9b-ba04-780d08153de2.png)
+
+
+
 
 
