@@ -24,4 +24,11 @@ CODE: [DHCP YML](https://github.com/Sguinther/SEC480TJ/blob/main/vyos-blue1.yml)
 
 ![image](https://user-images.githubusercontent.com/65420134/230254383-25a7e6ea-1fa4-45e0-b245-59a55993d2d4.png)
 
+### 480-utils:
+
+Here we need to clone 3 rocky boxes from the rockee base snapshot, heres what one pass of this looks like using my copy-vm function:
+
+![image](https://user-images.githubusercontent.com/65420134/230255698-32ef1a26-2589-4ab5-af6c-672258a9c1a4.png)
+
+
 
