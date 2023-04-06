@@ -1,6 +1,6 @@
 # Blue network and ansible
 
-ROCKY BASE IMAGE:
+### ROCKY BASE IMAGE:
 
 1. Download iso and upload to your datastore
 2. Create the new vm:
@@ -12,4 +12,6 @@ ROCKY BASE IMAGE:
 - `wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh`
 - `chmod 777 rhel-sealer.sh`
 - Run and take base snapshot
+
+### ANSIBLE:
 
