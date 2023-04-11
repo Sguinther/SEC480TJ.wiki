@@ -1,6 +1,6 @@
 # Blue network and ansible
 
-### ROCKY BASE IMAGE:
+### ROCKY BASE IMAGE/ 7.1:
 
 1. Download iso and upload to your datastore
 2. Create the new vm:
@@ -12,7 +12,7 @@
 - `wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh`
 - `chmod 777 rhel-sealer.sh`
 - Run and take base snapshot
-
+## 7.2
 ### ANSIBLE:
 
 DHCP CONFIG:
@@ -35,7 +35,7 @@ If all went well with your dhcp set up using ansible, the first pass of this sho
 ![image](https://user-images.githubusercontent.com/65420134/230255939-cd278b96-fa2e-4a9b-ba04-780d08153de2.png)
 
 
-## 7.3
+### 7.3
 
 
 
