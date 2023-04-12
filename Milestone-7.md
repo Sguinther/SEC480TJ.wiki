@@ -43,5 +43,14 @@ CODE: [rocky-play.yml](https://github.com/Sguinther/SEC480TJ/blob/main/rocky-pla
 
 ![image](https://user-images.githubusercontent.com/65420134/231296438-7033ed45-109f-4088-b687-cf3b89184d7c.png)
 
+## 7.4
+
+### Ubuntu:
+
+CODE: [ubuntu.yml](https://github.com/Sguinther/SEC480TJ/blob/main/ubuntu.yml) [inv](https://github.com/Sguinther/SEC480TJ/blob/main/rockyandubuntuinv.yml)
+
+![image](https://user-images.githubusercontent.com/65420134/231575662-7e2b8dd2-a819-4656-8479-1baef6cf18f3.png)
+
+
 
 
