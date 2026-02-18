@@ -1,9 +1,9 @@
-# **Welcome, Luc**
+# **Welcome, Luc (or anyone using my stuff ig i just know luc is here)**
 <img width="245" height="205" alt="computerjak-removebg-preview" src="https://github.com/user-attachments/assets/05319069-f8e4-4c68-9c0f-1b0cfd60a52b" />
 
 I hope this finds you well,
 
-I saw you at price chopper the other day as you were driving out and i waved but you didnt see me and i felt like a chud then bought a ham
+(Luc Specific) I saw you at price chopper the other day as you were driving out and i waved but you didnt see me and i felt like a chud then bought a ham
 
 Click [here](http://www.youshouldhaveseenthis.com/)
 Or [here](https://findtheinvisiblecow.com/)this is a good one
