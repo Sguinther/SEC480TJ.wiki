@@ -1,2 +1,10 @@
-# **Welcome, Luc Evans**
+# **Welcome, Luc**
 <img width="245" height="205" alt="computerjak-removebg-preview" src="https://github.com/user-attachments/assets/05319069-f8e4-4c68-9c0f-1b0cfd60a52b" />
+
+I hope this finds you well,
+
+Click [here](https://www.klustikaravirs.lv/)
+
+12 piece mild tender family meal combo, one large red beans and rice, one large fry. Let me also get a large fountain drink, yeah nah extra charge is alright i saw that it wasn't a part of the family combo. Can I also get a couple blackened ranch dipping sauces thanks.
+
+![download1](https://github.com/user-attachments/assets/59d42af0-e2b0-4561-a594-973ed2c271c6)
