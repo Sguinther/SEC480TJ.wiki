@@ -4,6 +4,8 @@
 I hope this finds you well,
 
 Click [here](http://www.youshouldhaveseenthis.com/)
+Or [here](https://findtheinvisiblecow.com/)this is a good one
+[this](https://cat-bounce.com/) ones pretty good too
 
 12 piece mild tender family meal combo, one large red beans and rice, one large fry. Let me also get a large fountain drink, yeah nah extra charge is alright i saw that it wasn't a part of the family combo. Can I also get a couple blackened ranch dipping sauces thanks.
 
