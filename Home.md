@@ -3,6 +3,8 @@
 
 I hope this finds you well,
 
+I saw you at price chopper the other day as you were driving out and i waved but you didnt see me and i felt like a chud then bought a ham
+
 Click [here](http://www.youshouldhaveseenthis.com/)
 Or [here](https://findtheinvisiblecow.com/)this is a good one
 [this](https://cat-bounce.com/) ones pretty good too
